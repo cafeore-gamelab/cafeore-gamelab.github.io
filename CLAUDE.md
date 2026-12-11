@@ -1,6 +1,6 @@
 # CLAUDE.md — Cafeore Game Lab のサイト
 
-GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `cafeore56.github.io` から引っ越し）（公開先 https://cafeore-gamelab.github.io/ ）。ビルドなしの素の HTML/CSS。作業は **main に直接コミット・プッシュ**（push すると1〜2分で公開される）。
+GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `cafeore56.github.io` から引っ越し）（公開先 https://cafeoregamelab.com/ 。2026-12-11 に独自ドメイン化、Cloudflare で取得。旧 github.io は自動で転送される）。ビルドなしの素の HTML/CSS。作業は **main に直接コミット・プッシュ**（push すると1〜2分で公開される）。
 
 ## 決まりごと
 - ユーザーは初級者。回答・コミットメッセージは日本語、専門用語は短く説明する
@@ -12,7 +12,7 @@ GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `caf
 |---|---|
 | `/` | マーケティング URL。LAB の約束・ゲーム一覧・実況の方針 |
 | `/privacy/` | 全アプリ共通のプライバシーポリシー（iPhone・Android 両方向け。App Store の「App のプライバシー」と Google Play の「データ セーフティ」の申告、両方と中身をそろえる） |
-| `/support/` | サポート URL。問い合わせ先 gamelab.cafeore@gmail.com（コピーボタンつき） |
+| `/support/` | サポート URL。問い合わせ先 info@cafeoregamelab.com（コピーボタンつき。Cloudflare のメール転送で gamelab.cafeore@gmail.com に届く。受信専用） |
 | `/app-ads.txt` | AdMob の確認用。ドメインのルートに置く必要がある |
 
 - App Store のサポート URL・マーケティング URL は変えるたびに新バージョンの申請が要るので、住所（ドメイン）は軽く変えない
