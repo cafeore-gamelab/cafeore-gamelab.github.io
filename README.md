@@ -8,6 +8,7 @@
 | `index.html` | トップ（LAB の約束・ゲーム一覧・実況の方針） | マーケティング URL：`https://cafeoregamelab.com/` |
 | `privacy/index.html` | 全アプリ共通のプライバシーポリシー | プライバシーポリシー URL：`https://cafeoregamelab.com/privacy/` |
 | `support/index.html` | 問い合わせ・よくある質問 | サポート URL：`https://cafeoregamelab.com/support/` |
+| `oshikatu/` | iPhone アプリ「推し活」の紹介・サポート・プライバシーポリシー・利用規約 | マーケティング URL：`https://cafeoregamelab.com/oshikatu/`／サポート URL：`https://cafeoregamelab.com/oshikatu/support/`／プライバシーポリシー URL：`https://cafeoregamelab.com/oshikatu/privacy/` |
 | `app-ads.txt` | AdMob の確認用（ドメインのルートに置く必要がある） | （マーケティング URL から AdMob が見に来る） |
 | `404.html`・`style.css`・`images/`・`.nojekyll` | 見た目・おまけ | — |
 

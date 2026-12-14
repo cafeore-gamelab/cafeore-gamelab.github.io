@@ -13,6 +13,10 @@ GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `caf
 | `/` | マーケティング URL。LAB の約束・ゲーム一覧・実況の方針 |
 | `/privacy/` | 全アプリ共通のプライバシーポリシー（iPhone・Android 両方向け。App Store の「App のプライバシー」と Google Play の「データ セーフティ」の申告、両方と中身をそろえる） |
 | `/support/` | サポート URL。問い合わせ先 info@cafeoregamelab.com（コピーボタンつき。Cloudflare のメール転送で gamelab.cafeore@gmail.com に届く。受信専用） |
+| `/oshikatu/` | iPhone アプリ「推し活」のマーケティング URL（アプリの紹介） |
+| `/oshikatu/privacy/` | 推し活のプライバシーポリシー URL（ゲームとは別。広告なし・端末内保存のアプリなので中身がちがう） |
+| `/oshikatu/terms/` | 推し活の利用規約 |
+| `/oshikatu/support/` | 推し活のサポート URL（よくある質問つき） |
 | `/app-ads.txt` | AdMob の確認用。ドメインのルートに置く必要がある |
 
 - App Store のサポート URL・マーケティング URL は変えるたびに新バージョンの申請が要るので、住所（ドメイン）は軽く変えない
@@ -35,3 +39,7 @@ GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `caf
 - サポートの「Android で広告の削除が戻る方法」（今は「開き直すと自動で戻る」）が、ゲームの作りと合っているか
 - サポートの「Android の機種変更での引き継ぎ」（今は「Google アカウントのバックアップで引き継がれる」）が、ゲームの作りと合っているか
 - プライバシーポリシーの外部サービスの表が、ゲームが実際に使うサービスと合っているか
+
+## 推し活（アプリ）のページ
+- `oshikatu/privacy/` と `oshikatu/terms/` は**自動で作っている**。手で直さない。推し活のリポジトリ（`cafeore56/oshikatu`）の `docs/` から、`python3 scripts/make_web_legal_pages.py ../cafeore-gamelab.github.io` で作り直す（アプリの中の文と同じ中身にそろえるため）
+- App Store で公開したら、`oshikatu/index.html` の「近日公開」を「App Store で見る」のリンクに変える

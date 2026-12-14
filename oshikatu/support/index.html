@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>サポート｜推し活｜Cafeore Game Lab</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../icon.png">
+</head>
+<body class="app-oshikatu">
+<div class="wrap">
+<header>
+  <a href="../../" style="display:flex;align-items:center;gap:12px"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 22h30v18a14 14 0 0 1-14 14h-2A14 14 0 0 1 14 40z" fill="#b0703f"/><path d="M44 27h4a7 7 0 0 1 0 14h-4" fill="none" stroke="#b0703f" stroke-width="4"/><path d="M16 26h26" stroke="#f3e2cc" stroke-width="4" stroke-linecap="round"/><path d="M24 8c-3 4 3 6 0 10M32 8c-3 4 3 6 0 10" fill="none" stroke="#c9a789" stroke-width="3" stroke-linecap="round"/></svg><span class="brand">Cafeore Game Lab</span></a>
+  <nav><a href="../../#games">ゲーム</a><a href="../../#apps">アプリ</a><a href="../../support/">サポート</a></nav>
+</header>
+<nav class="appnav" aria-label="推し活のページ">
+  <a href="../"><img src="../icon.png" alt="">推し活</a>
+  <a href="../support/" aria-current="page">サポート</a>
+  <a href="../privacy/">プライバシーポリシー</a>
+  <a href="../terms/">利用規約</a>
+</nav>
+<main>
+<h1>推し活のサポート</h1>
+<p class="lead">使っていて困ったこと、不具合、ご感想・ご要望はこちらへどうぞ。</p>
+
+<h2>お問い合わせ</h2>
+<p>メール：<a href="mailto:info@cafeoregamelab.com"><strong>info@cafeoregamelab.com</strong></a>
+  <button type="button" class="copy" id="copy-mail">コピー</button></p>
+<p class="lead" style="font-size:.9rem">押してもメールの画面が開かないときは「コピー」を押して、お使いのメールアプリに貼りつけてください。</p>
+<script>
+document.getElementById('copy-mail').addEventListener('click', function () {
+  var b = this, mail = 'info@cafeoregamelab.com';
+  function done(){ b.textContent = 'コピーしました'; setTimeout(function(){ b.textContent = 'コピー'; }, 2000); }
+  if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(mail).then(done, fallback); } else { fallback(); }
+  function fallback(){ var t=document.createElement('textarea'); t.value=mail; document.body.appendChild(t); t.select(); try{document.execCommand('copy'); done();}catch(e){ b.textContent='長押しでコピーしてください'; } document.body.removeChild(t); }
+});
+</script>
+<p>不具合のご連絡には、次の3つを書いていただけると助かります。</p>
+<ul>
+  <li>お使いの iPhone の機種と iOS のバージョン（「設定 ＞ 一般 ＞ 情報」で見られます）</li>
+  <li>どの画面で、何をしたら、どうなったか</li>
+  <li>できれば、その画面のスクリーンショット</li>
+</ul>
+<p>個人で運営しているため、お返事に数日かかることがあります。</p>
+
+<h2>よくある質問</h2>
+<p><strong>Q. 機種変更をしたら、データは引き継げますか？</strong><br>
+A. データはお使いの iPhone の中に保存されています。iCloud バックアップや「クイックスタート」で新しい iPhone に移すと、推し・写真・予定などもそのまま引き継がれます。アプリを削除すると、データも消えてしまうのでご注意ください。</p>
+<p><strong>Q. Pro 版を買ったのに、無料版に戻っています。</strong><br>
+A. アプリの「設定」タブの「購入を復元」を押してください。買ったときと同じ Apple アカウントであれば、もう一度お金はかかりません。</p>
+<p><strong>Q. 通知が届きません。</strong><br>
+A. iPhone の「設定 ＞ 通知 ＞ 推し活」で、通知がオンになっているかを確かめてください。集中モード（おやすみモードなど）がオンのときも、通知が出ないことがあります。</p>
+<p><strong>Q. 通知やウィジェットに、推しの名前が出るのが恥ずかしいです。</strong><br>
+A. 通知は、iPhone の「設定 ＞ 通知 ＞ 推し活 ＞ プレビューを表示」で「ロックされていないときのみ」にすると、ロック画面では中身が出なくなります。ウィジェットは、ホーム画面やロック画面で長押しして取り除けます。</p>
+<p><strong>Q. Safari や X から予定を登録するには？</strong><br>
+A. ページやポストを開いて共有ボタンを押し、「推し活に追加」を選んでください。見つからないときは、共有の画面のアプリの並びをいちばん右までずらして「その他」から追加できます。</p>
+<p><strong>Q. 返金したいです。</strong><br>
+A. App Store での購入の返金は Apple が受け付けています。<a href="https://reportaproblem.apple.com/">Apple の「問題を報告する」</a>から申し込めます。</p>
+</main>
+<footer>
+  <p>Cafeore Game Lab<br>お問い合わせ：<a href="mailto:info@cafeoregamelab.com">info@cafeoregamelab.com</a></p>
+  <p>© 2026 Cafeore Game Lab</p>
+</footer>
+</div>
+</body>
+</html>
