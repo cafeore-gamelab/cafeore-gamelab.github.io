@@ -30,9 +30,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 @media (max-width:520px){header{flex-wrap:wrap}nav{margin-left:0;width:100%}}
 .copy{margin-left:8px;font:inherit;font-size:.85rem;padding:2px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 /* 推し活（アプリ）のページ。サイト全体の色はそのままに、目印の色だけピンクにする */
-/* 推し活（アプリ）のページ：アイコンに合わせたピンクとラベンダー。ダークモードでも白い背景のまま */
-.app-oshikatu{color-scheme:light}
+/* 推し活（アプリ）のページ：アイコンに合わせたピンクとラベンダー */
 .app-oshikatu{--bg:#ffffff;--card:#ffffff;--ink:#4a2a3c;--sub:#8b6579;--accent:#e0518c;--line:#f3dbe6;--lav:#9b7cf2;--pink-soft:#fff0f6;--lav-soft:#f5f1ff}
+@media (prefers-color-scheme:dark){.app-oshikatu{--bg:#1c1420;--card:#281d2d;--ink:#f6e8f0;--sub:#c9adbd;--accent:#ff8fbc;--line:#3c2c42;--lav:#b9a3ff;--pink-soft:#3a2131;--lav-soft:#2c2442}}
 .app-oshikatu{background:radial-gradient(800px 380px at 90% -12%,var(--lav-soft),transparent 65%),radial-gradient(600px 320px at -10% 0%,var(--pink-soft),transparent 65%),var(--bg);background-attachment:fixed}
 .app-oshikatu h2{border-left:0;padding-left:0;display:flex;align-items:center;gap:8px;font-size:1.3rem;margin:48px 0 6px}
 .app-oshikatu h2::before{content:"";width:18px;height:18px;flex:none;background:linear-gradient(135deg,var(--accent),var(--lav));clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
@@ -68,6 +68,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 .feature h3{margin:0 0 4px;font-size:1.02rem}
 .feature p{margin:0;font-size:.92rem;color:var(--sub)}
 .c-pink{--c:#ffe0ec}.c-yellow{--c:#fff1c9}.c-blue{--c:#dcebff}.c-mint{--c:#d9f5e8}.c-lav{--c:#ebe3ff}.c-peach{--c:#ffe5d6}
+@media (prefers-color-scheme:dark){.c-pink{--c:#4a2537}.c-yellow{--c:#463a1e}.c-blue{--c:#1f3047}.c-mint{--c:#1d3a30}.c-lav{--c:#33285a}.c-peach{--c:#4a2e24}}
 /* 無料版と Pro 版 */
 .plans{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
