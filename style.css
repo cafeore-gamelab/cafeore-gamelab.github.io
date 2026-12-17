@@ -30,8 +30,12 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 @media (max-width:520px){header{flex-wrap:wrap}nav{margin-left:0;width:100%}}
 .copy{margin-left:8px;font:inherit;font-size:.85rem;padding:2px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 /* 推し活（アプリ）のページ。サイト全体の色はそのままに、目印の色だけピンクにする */
-.app-oshikatu{--accent:#d9487f}
-@media (prefers-color-scheme:dark){.app-oshikatu{--accent:#f58db3}}
+/* 推し活（アプリ）のページ：アイコンに合わせたピンクとラベンダー */
+.app-oshikatu{--bg:#fff6fa;--card:#ffffff;--ink:#4a2a3c;--sub:#8b6579;--accent:#e0518c;--line:#f3dbe6;--lav:#9b7cf2;--pink-soft:#ffe3ef;--lav-soft:#ece5ff}
+@media (prefers-color-scheme:dark){.app-oshikatu{--bg:#1c1420;--card:#281d2d;--ink:#f6e8f0;--sub:#c9adbd;--accent:#ff8fbc;--line:#3c2c42;--lav:#b9a3ff;--pink-soft:#3a2131;--lav-soft:#2c2442}}
+.app-oshikatu{background:radial-gradient(900px 500px at 85% -10%,var(--lav-soft),transparent 70%),radial-gradient(700px 420px at -10% 10%,var(--pink-soft),transparent 70%),var(--bg);background-attachment:fixed}
+.app-oshikatu h2{border-left:0;padding-left:0;display:flex;align-items:center;gap:8px;font-size:1.3rem;margin:48px 0 6px}
+.app-oshikatu h2::before{content:"";width:18px;height:18px;flex:none;background:linear-gradient(135deg,var(--accent),var(--lav));clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
 .appnav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:16px 0 0;font-size:.92rem}
 .appnav a{color:var(--sub);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
 .appnav a:first-child{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);margin-right:4px}
@@ -41,10 +45,52 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 .app-hero img{width:112px;height:112px;border-radius:25px;flex:none;box-shadow:0 6px 20px rgba(217,72,127,.22)}
 .app-hero h1{margin:0 0 4px}
 .app-hero p{margin:0;color:var(--sub)}
-.features{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-top:12px}
-.feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.feature h3{margin:0 0 4px;font-size:1rem}
+/* 紹介ページの上の大きな帯 */
+.oshi-hero{position:relative;overflow:hidden;margin:28px 0 8px;padding:44px 28px 40px;border-radius:28px;text-align:center;color:#fff;background:linear-gradient(135deg,#ff8ab8 0%,#e96aa8 38%,#a98cf5 100%);box-shadow:0 18px 50px rgba(224,81,140,.28)}
+.oshi-hero .sparkle{position:absolute;fill:#fff;opacity:.85;pointer-events:none}
+.oshi-hero .icon{width:128px;height:128px;border-radius:29px;display:block;margin:0 auto 18px;box-shadow:0 12px 34px rgba(80,20,60,.35),0 0 0 6px rgba(255,255,255,.35);animation:float 5s ease-in-out infinite}
+.oshi-hero .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.22);margin:0 0 10px}
+.oshi-hero h1{font-size:2.6rem;line-height:1.2;margin:0 0 10px;letter-spacing:.04em;text-shadow:0 2px 12px rgba(120,30,80,.25)}
+.oshi-hero .catch{font-size:1.15rem;font-weight:700;margin:0 auto 6px;max-width:30em;color:#fff}
+.oshi-hero .sub{font-size:.95rem;margin:0 auto 22px;max-width:32em;color:rgba(255,255,255,.92)}
+.oshi-hero .soon{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:999px;background:#fff;color:#d2467f;font-weight:700;font-size:.95rem;box-shadow:0 6px 18px rgba(120,30,80,.2)}
+.oshi-hero .store{background:#fff;color:#d2467f;font-weight:700;padding:10px 22px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.oshi-hero .icon{animation:none}}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{font-size:.85rem;font-weight:700;color:#fff;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35)}
+.section-lead{color:var(--sub);margin:0 0 4px}
+/* できること */
+.features{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:16px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;box-shadow:0 4px 16px rgba(224,81,140,.07);transition:transform .2s,box-shadow .2s}
+.feature:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(224,81,140,.15)}
+.feature .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:10px;background:var(--c,var(--pink-soft))}
+.feature h3{margin:0 0 4px;font-size:1.02rem}
 .feature p{margin:0;font-size:.92rem;color:var(--sub)}
+.c-pink{--c:#ffe0ec}.c-yellow{--c:#fff1c9}.c-blue{--c:#dcebff}.c-mint{--c:#d9f5e8}.c-lav{--c:#ebe3ff}.c-peach{--c:#ffe5d6}
+@media (prefers-color-scheme:dark){.c-pink{--c:#4a2537}.c-yellow{--c:#463a1e}.c-blue{--c:#1f3047}.c-mint{--c:#1d3a30}.c-lav{--c:#33285a}.c-peach{--c:#4a2e24}}
+/* 無料版と Pro 版 */
+.plans{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:16px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.plan h3{margin:0 0 2px;font-size:1.1rem}
+.plan .price{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.plan ul{margin:0;padding:0;list-style:none}
+.plan li{padding:4px 0 4px 26px;position:relative;font-size:.94rem}
+.plan li::before{content:"✓";position:absolute;left:4px;top:4px;color:var(--accent);font-weight:700}
+.plan.pro{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--accent),var(--lav)) border-box}
+.plan.pro h3{background:linear-gradient(135deg,var(--accent),var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* あんしん */
+.promises{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:16px}
+.promises div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;text-align:center}
+.promises .big{font-size:1.8rem;display:block;margin-bottom:4px}
+.promises b{display:block;margin-bottom:2px}
+.promises span.s{font-size:.88rem;color:var(--sub)}
+/* 最後の帯 */
+.oshi-end{margin:48px 0 0;padding:28px 20px;border-radius:24px;text-align:center;background:linear-gradient(135deg,var(--pink-soft),var(--lav-soft));border:1px solid var(--line)}
+.oshi-end img{width:64px;height:64px;border-radius:15px;display:block;margin:0 auto 10px;box-shadow:0 6px 18px rgba(224,81,140,.25)}
+.oshi-end p{margin:0 0 4px}
+.oshi-end .note{color:var(--sub);font-size:.88rem}
+@media (max-width:520px){.oshi-hero{padding:36px 18px 32px;border-radius:24px}.oshi-hero h1{font-size:2.1rem}.oshi-hero .icon{width:108px;height:108px;border-radius:25px}.oshi-hero .catch{font-size:1.05rem}.features{gap:10px}.feature{display:grid;grid-template-columns:46px 1fr;column-gap:14px;padding:14px}.feature .ic{grid-row:span 2;margin:0}}
 .legal h2{margin-top:36px}
 .legal ol{padding-left:1.4em}
 .game .store,.game .badge{margin-top:4px}
