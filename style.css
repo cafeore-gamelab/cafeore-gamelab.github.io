@@ -31,9 +31,9 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 .copy{margin-left:8px;font:inherit;font-size:.85rem;padding:2px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 /* 推し活（アプリ）のページ。サイト全体の色はそのままに、目印の色だけピンクにする */
 /* 推し活（アプリ）のページ：アイコンに合わせたピンクとラベンダー */
-.app-oshikatu{--bg:#fff6fa;--card:#ffffff;--ink:#4a2a3c;--sub:#8b6579;--accent:#e0518c;--line:#f3dbe6;--lav:#9b7cf2;--pink-soft:#ffe3ef;--lav-soft:#ece5ff}
+.app-oshikatu{--bg:#ffffff;--card:#ffffff;--ink:#4a2a3c;--sub:#8b6579;--accent:#e0518c;--line:#f3dbe6;--lav:#9b7cf2;--pink-soft:#fff0f6;--lav-soft:#f5f1ff}
 @media (prefers-color-scheme:dark){.app-oshikatu{--bg:#1c1420;--card:#281d2d;--ink:#f6e8f0;--sub:#c9adbd;--accent:#ff8fbc;--line:#3c2c42;--lav:#b9a3ff;--pink-soft:#3a2131;--lav-soft:#2c2442}}
-.app-oshikatu{background:radial-gradient(900px 500px at 85% -10%,var(--lav-soft),transparent 70%),radial-gradient(700px 420px at -10% 10%,var(--pink-soft),transparent 70%),var(--bg);background-attachment:fixed}
+.app-oshikatu{background:radial-gradient(800px 380px at 90% -12%,var(--lav-soft),transparent 65%),radial-gradient(600px 320px at -10% 0%,var(--pink-soft),transparent 65%),var(--bg);background-attachment:fixed}
 .app-oshikatu h2{border-left:0;padding-left:0;display:flex;align-items:center;gap:8px;font-size:1.3rem;margin:48px 0 6px}
 .app-oshikatu h2::before{content:"";width:18px;height:18px;flex:none;background:linear-gradient(135deg,var(--accent),var(--lav));clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
 .appnav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:16px 0 0;font-size:.92rem}
