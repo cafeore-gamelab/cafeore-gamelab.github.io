@@ -43,3 +43,6 @@ GitHub Pages の組織サイト（組織 `cafeore-gamelab`、2026-11-09 に `caf
 ## 推し活（アプリ）のページ
 - `oshikatu/privacy/` と `oshikatu/terms/` は**自動で作っている**。手で直さない。推し活のリポジトリ（`cafeore56/oshikatu`）の `docs/` から、`python3 scripts/make_web_legal_pages.py ../cafeore-gamelab.github.io` で作り直す（アプリの中の文と同じ中身にそろえるため）
 - App Store で公開したら、`oshikatu/index.html` の「近日公開」を「App Store で見る」のリンクに変える
+
+## style.css を変えたら
+- ブラウザが古い style.css を最大10分持ちつづけるので、全ページの `style.css?v=日付` の日付を新しくする（推し活の規約・ポリシーは、推し活のリポジトリの `scripts/make_web_legal_pages.py` の中の日付を変えて作り直す）
